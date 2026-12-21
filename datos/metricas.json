@@ -1,0 +1,77 @@
+{
+  "funciones": {
+    "cuadrado": {
+      "formula": "f(x) = x²",
+      "dominio": [
+        -2.0,
+        2.0
+      ],
+      "f_min_hz": 110.0,
+      "f_max_hz": 880.0
+    },
+    "seno": {
+      "formula": "f(x) = sen(x)",
+      "dominio": [
+        -6.283185307179586,
+        6.283185307179586
+      ],
+      "f_min_hz": 110.0,
+      "f_max_hz": 880.0
+    },
+    "absoluto": {
+      "formula": "f(x) = |x|",
+      "dominio": [
+        -2.0,
+        2.0
+      ],
+      "f_min_hz": 110.0,
+      "f_max_hz": 880.0
+    },
+    "exponencial": {
+      "formula": "f(x) = eˣ",
+      "dominio": [
+        -2.0,
+        2.0
+      ],
+      "f_min_hz": 110.0,
+      "f_max_hz": 880.0
+    },
+    "logaritmo": {
+      "formula": "f(x) = ln(x)",
+      "dominio": [
+        0.05,
+        5.0
+      ],
+      "f_min_hz": 110.0,
+      "f_max_hz": 880.0
+    },
+    "tangente": {
+      "formula": "f(x) = tan(x)",
+      "dominio": [
+        -1.4,
+        1.4
+      ],
+      "f_min_hz": 113.9,
+      "f_max_hz": 849.7
+    },
+    "x-sen-inv": {
+      "formula": "f(x) = x·sen(1/x)",
+      "dominio": [
+        -1.0,
+        1.0
+      ],
+      "f_min_hz": 248.2,
+      "f_max_hz": 746.3
+    }
+  },
+  "cruces_0_02_a_0_35": 15,
+  "cruces_0_02_a_0_35_analitico": 15,
+  "cruces_0_01_a_1": 31,
+  "cruces_0_05_a_1": 6,
+  "duracion_s": 45.0,
+  "audio": {
+    "lufs_antes": -4.9,
+    "ganancia_db": -9.1,
+    "lufs_objetivo": -14.0
+  }
+}
